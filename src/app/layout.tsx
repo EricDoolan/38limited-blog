@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Fraunces, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -43,26 +42,23 @@ export default function RootLayout({
       <body>
         <header className="site-header">
           <div className="container header-inner">
-            <Link href="/" className="brand">
+            <a href="https://38limited.com/" className="brand" aria-label="38Limited home">
               <span className="brand-mark">38</span>
               <span className="brand-text">
                 <strong>38LIMITED</strong>
                 <span className="brand-sub">Journal</span>
               </span>
-            </Link>
-            <nav className="nav-links">
-              <Link href="/">Journal</Link>
-              <Link href="/posts/griffon-time-desert-paws" className="nav-pill">
-                Play Griffon Time
-              </Link>
+            </a>
+            <nav className="nav-links" aria-label="Primary navigation">
+              <a href="https://38limited.com/">Home</a>
               <a
-                href="https://38limited.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="nav-external"
+                href="https://38limited.com/blog/"
+                aria-current="page"
+                className="nav-pill"
               >
-                38limited.com ↗
+                Blog
               </a>
+              <a href="https://38limited.com/lab/">Lab</a>
             </nav>
           </div>
         </header>
@@ -76,15 +72,10 @@ export default function RootLayout({
               interactive builds.
             </p>
             <p className="footer-note">
-              Standalone journal ahead of the upcoming{" "}
-              <a
-                href="https://38limited.com"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                38limited.com
-              </a>{" "}
-              site overhaul.
+              Explore{" "}
+              <a href="https://38limited.com/">Home</a> ·{" "}
+              <a href="https://38limited.com/blog/">Blog</a> ·{" "}
+              <a href="https://38limited.com/lab/">Lab</a>
             </p>
           </div>
         </footer>
